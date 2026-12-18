@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.jsonl
+*.sqlite3
+*.state.json
